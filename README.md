@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=220&text=Yevan%20Dewathanthriarachchi&fontColor=f4f1ea&fontSize=40&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%C2%B7%20SRI%20LANKA&descColor=a3a09a&descSize=14&descAlignY=64" width="100%" alt="Yevan Dewathanthriarachchi, Software Engineer, Sri Lanka" />
+<img src="./header.svg" width="100%" alt="Yevan Dewathanthriarachchi, Software Engineer, Sri Lanka" />
 
 <a href="https://www.yevanda.com">
 <img src="https://img.shields.io/badge/PORTFOLIO-yevanda.com-f4f1ea?style=for-the-badge&labelColor=15140f" alt="Portfolio" />
